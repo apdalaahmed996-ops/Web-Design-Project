@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anisa— Luxury Jewelry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+<style>
+
+
+</style>
+</head>
+<body>
+
+  <!-- ─── NAVBAR ─────────────────────────────────────────────── -->
+  <header class="navbar" id="navbar">
+    <a href="#" class="nav-logo">
+      <span class="logo-mark">✦</span>
+      <span class="logo-text">Aurum</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#hero">Home</a>
+      <a href="#products">Shop</a>
+      <a href="#collections">Collections</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#products" class="nav-cta">Shop Now</a>
+  </header>
+
+  <!-- ─── HERO ──────────────────────────────────────────────── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <svg class="hero-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="glow1" cx="30%" cy="50%" r="60%">
+            <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.18"/>
+            <stop offset="100%" stop-color="#111111" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="glow2" cx="75%" cy="40%" r="45%">
+            <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.10"/>
+            <stop offset="100%" stop-color="#111111" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="1440" height="900" fill="#111111"/>
+        <rect width="1440" height="900" fill="url(#glow1)"/>
+        <rect width="1440" height="900" fill="url(#glow2)"/>
+        <circle cx="900" cy="450" r="260" fill="none" stroke="#D4AF37" stroke-width="0.6" opacity="0.35" class="hero-ring r1"/>
+        <circle cx="900" cy="450" r="200" fill="none" stroke="#D4AF37" stroke-width="0.4" opacity="0.25" class="hero-ring r2"/>
+        <circle cx="900" cy="450" r="320" fill="none" stroke="#D4AF37" stroke-width="0.3" opacity="0.15" class="hero-ring r3"/>
+        <polygon points="900,210 980,450 900,550 820,450" fill="none" stroke="#D4AF37" stroke-width="1" opacity="0.5" class="hero-diamond"/>
+        <polygon points="900,230 965,450 900,535 835,450" fill="#D4AF37" opacity="0.04"/>
+        <circle cx="680" cy="180" r="2" fill="#D4AF37" opacity="0.7" class="sparkle s1"/>
+        <circle cx="1100" cy="700" r="1.5" fill="#D4AF37" opacity="0.6" class="sparkle s2"/>
+        <circle cx="300" cy="600" r="1.5" fill="#D4AF37" opacity="0.5" class="sparkle s3"/>
+        <circle cx="1200" cy="220" r="2" fill="#D4AF37" opacity="0.6" class="sparkle s4"/>
+        <circle cx="450" cy="350" r="1" fill="#D4AF37" opacity="0.4" class="sparkle s5"/>
+        <circle cx="1050" cy="120" r="1.5" fill="#D4AF37" opacity="0.5" class="sparkle s1"/>
+        <line x1="60" y1="450" x2="700" y2="450" stroke="#D4AF37" stroke-width="0.3" opacity="0.2"/>
+      </svg>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Est. 2010 &nbsp;·&nbsp; Handcrafted</p>
+      <h1 class="hero-heading">
+        Luxury Jewelry<br/>
+        <em>For Every Moment</em>
+      </h1>
+      <p class="hero-sub">From intimate celebrations to quiet everyday elegance — each piece is designed to become part of your story.</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn-primary">Shop the Collection</a>
+        <a href="#collections" class="btn-ghost">Explore Lookbook</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- ─── MARQUEE STRIP ─────────────────────────────────────── -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">
+      <span>18K Gold</span><span class="sep">✦</span>
+      <span>Ethically Sourced</span><span class="sep">✦</span>
+      <span>Handcrafted</span><span class="sep">✦</span>
+      <span>Lifetime Warranty</span><span class="sep">✦</span>
+      <span>Free Engraving</span><span class="sep">✦</span>
+      <span>Bespoke Design</span><span class="sep">✦</span>
+      <span>18K Gold</span><span class="sep">✦</span>
+      <span>Ethically Sourced</span><span class="sep">✦</span>
+      <span>Handcrafted</span><span class="sep">✦</span>
+      <span>Lifetime Warranty</span><span class="sep">✦</span>
+      <span>Free Engraving</span><span class="sep">✦</span>
+      <span>Bespoke Design</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ─── COLLECTIONS ───────────────────────────────────────── -->
+  <section class="collections" id="collections">
+    <div class="section-header">
+      <p class="section-eyebrow">Our World</p>
+      <h2 class="section-title">Collections</h2>
+      <p class="section-desc">Each collection tells a story — rooted in nature, myth, and the geometry of light.</p>
+    </div>
+
+    <div class="collections-grid">
+      <a href="#products" class="collection-card" style="--card-delay:0s">
+        <div class="ccard-img">
+          <svg viewBox="0 0 320 380" xmlns="http://www.w3.org/2000/svg">
+            <rect width="320" height="380" fill="#1a1610"/>
+            <circle cx="160" cy="175" r="90" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity="0.6"/>
+            <circle cx="160" cy="175" r="60" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity="0.4"/>
+            <circle cx="160" cy="175" r="30" fill="#D4AF37" opacity="0.15"/>
+            <circle cx="160" cy="175" r="10" fill="#D4AF37" opacity="0.5"/>
+            <polygon points="160,135 175,155 160,168 145,155" fill="#D4AF37" opacity="0.8"/>
+            <polygon points="160,135 175,155 160,148 145,155" fill="#F5EFE6" opacity="0.3"/>
+            <text x="160" y="310" text-anchor="middle" fill="#D4AF37" font-family="Cormorant Garamond" font-size="14" letter-spacing="4" opacity="0.7">RINGS</text>
+          </svg>
+        </div>
+        <div class="ccard-body">
+          <h3>Rings</h3>
+          <p>Solitaires, bands, and stacked sets — each a quiet declaration.</p>
+          <span class="ccard-link">Explore <span>→</span></span>
+        </div>
+      </a>
+
+      <a href="#products" class="collection-card featured" style="--card-delay:.1s">
+        <div class="ccard-img">
+          <svg viewBox="0 0 320 380" xmlns="http://www.w3.org/2000/svg">
+            <rect width="320" height="380" fill="#1a1610"/>
+            <path d="M80,80 Q160,200 240,80" fill="none" stroke="#D4AF37" stroke-width="1.2" opacity="0.5" stroke-dasharray="4 3"/>
+            <path d="M80,80 Q160,210 240,80" fill="none" stroke="#D4AF37" stroke-width="0.5" opacity="0.3"/>
+            <polygon points="160,210 174,240 160,255 146,240" fill="#D4AF37" opacity="0.85"/>
+            <polygon points="160,210 174,240 160,248 146,240" fill="#F5EFE6" opacity="0.25"/>
+            <circle cx="160" cy="230" r="4" fill="#F5EFE6" opacity="0.6"/>
+            <circle cx="80" cy="80" r="3" fill="#D4AF37" opacity="0.6"/>
+            <circle cx="240" cy="80" r="3" fill="#D4AF37" opacity="0.6"/>
+            <text x="160" y="310" text-anchor="middle" fill="#D4AF37" font-family="Cormorant Garamond" font-size="14" letter-spacing="4" opacity="0.7">NECKLACES</text>
+          </svg>
+        </div>
+        <div class="ccard-body">
+          <h3>Necklaces</h3>
+          <p>Delicate chains and pendants that rest close to what matters most.</p>
+          <span class="ccard-link">Explore <span>→</span></span>
+        </div>
+        <div class="featured-tag">Bestseller</div>
+      </a>
+
+      <a href="#products" class="collection-card" style="--card-delay:.2s">
+        <div class="ccard-img">
+          <svg viewBox="0 0 320 380" xmlns="http://www.w3.org/2000/svg">
+            <rect width="320" height="380" fill="#1a1610"/>
+            <ellipse cx="160" cy="175" rx="90" ry="40" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity="0.6"/>
+            <ellipse cx="160" cy="175" rx="90" ry="40" fill="none" stroke="#D4AF37" stroke-width="0.4" opacity="0.2" transform="translate(0,4)"/>
+            <circle cx="160" cy="135" r="6" fill="#D4AF37" opacity="0.9"/>
+            <circle cx="200" cy="143" r="4" fill="#D4AF37" opacity="0.6"/>
+            <circle cx="120" cy="143" r="4" fill="#D4AF37" opacity="0.6"/>
+            <circle cx="230" cy="163" r="3" fill="#D4AF37" opacity="0.4"/>
+            <circle cx="90" cy="163" r="3" fill="#D4AF37" opacity="0.4"/>
+            <text x="160" y="310" text-anchor="middle" fill="#D4AF37" font-family="Cormorant Garamond" font-size="14" letter-spacing="4" opacity="0.7">BRACELETS</text>
+          </svg>
+        </div>
+        <div class="ccard-body">
+          <h3>Bracelets</h3>
+          <p>Tennis chains, cuffs, and charm bracelets with enduring presence.</p>
+          <span class="ccard-link">Explore <span>→</span></span>
+        </div>
+      </a>
+
+      <a href="#products" class="collection-card" style="--card-delay:.3s">
+        <div class="ccard-img">
+          <svg viewBox="0 0 320 380" xmlns="http://www.w3.org/2000/svg">
+            <rect width="320" height="380" fill="#1a1610"/>
+            <line x1="120" y1="80" x2="120" y2="115" stroke="#D4AF37" stroke-width="1.2" opacity="0.6"/>
+            <line x1="200" y1="80" x2="200" y2="115" stroke="#D4AF37" stroke-width="1.2" opacity="0.6"/>
+            <path d="M120,115 Q105,155 120,185 Q135,155 120,115Z" fill="#D4AF37" opacity="0.7"/>
+            <path d="M200,115 Q185,155 200,185 Q215,155 200,115Z" fill="#D4AF37" opacity="0.7"/>
+            <circle cx="120" cy="78" r="5" fill="#D4AF37" opacity="0.9"/>
+            <circle cx="200" cy="78" r="5" fill="#D4AF37" opacity="0.9"/>
+            <circle cx="120" cy="78" r="2" fill="#F5EFE6" opacity="0.6"/>
+            <circle cx="200" cy="78" r="2" fill="#F5EFE6" opacity="0.6"/>
+            <text x="160" y="310" text-anchor="middle" fill="#D4AF37" font-family="Cormorant Garamond" font-size="14" letter-spacing="4" opacity="0.7">EARRINGS</text>
+          </svg>
+        </div>
+        <div class="ccard-body">
+          <h3>Earrings</h3>
+          <p>Studs, drops, and chandeliers — for the moments you want remembered.</p>
+          <span class="ccard-link">Explore <span>→</span></span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ─── PRODUCTS ─────────────────────────────────────────── -->
+  <section class="products" id="products">
+    <div class="section-header light">
+      <p class="section-eyebrow">Curated Edit</p>
+      <h2 class="section-title">Featured Pieces</h2>
+      <p class="section-desc">Individually crafted. Endlessly cherished.</p>
+    </div>
+
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-img">
+          <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+            <rect width="300" height="300" fill="#F5EFE6"/>
+            <circle cx="150" cy="140" r="75" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity="0.5"/>
+            <circle cx="150" cy="140" r="50" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity="0.3"/>
+            <polygon points="150,90 168,128 210,135 180,164 187,206 150,186 113,206 120,164 90,135 132,128" fill="#D4AF37" opacity="0.25"/>
+            <polygon points="150,90 168,128 210,135 180,164 187,206 150,186 113,206 120,164 90,135 132,128" fill="none" stroke="#D4AF37" stroke-width="1" opacity="0.8"/>
+            <circle cx="150" cy="140" r="8" fill="#D4AF37" opacity="0.9"/>
+          </svg>
+          <div class="product-badge">New</div>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Rings</p>
+          <h3 class="product-name">Soleil Solitaire Ring</h3>
+          <div class="product-footer">
+            <span class="product-price">$1,280</span>
+            <button class="btn-add">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+            <rect width="300" height="300" fill="#F5EFE6"/>
+            <path d="M60,60 Q150,180 240,60" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity="0.5" stroke-dasharray="6 3"/>
+            <path d="M60,60 Q150,190 240,60" fill="none" stroke="#D4AF37" stroke-width="0.6" opacity="0.3"/>
+            <line x1="150" y1="190" x2="150" y2="215" stroke="#D4AF37" stroke-width="1" opacity="0.5"/>
+            <polygon points="150,215 162,238 150,250 138,238" fill="#D4AF37" opacity="0.85"/>
+            <polygon points="150,215 162,238 150,243 138,238" fill="#FFFFFF" opacity="0.4"/>
+            <circle cx="60" cy="60" r="4" fill="#D4AF37" opacity="0.8"/>
+            <circle cx="240" cy="60" r="4" fill="#D4AF37" opacity="0.8"/>
+          </svg>
+          <div class="product-badge sale">Sale</div>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Necklaces</p>
+          <h3 class="product-name">Luna Drop Pendant</h3>
+          <div class="product-footer">
+            <span class="product-price">$890 <s>$1,150</s></span>
+            <button class="btn-add">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+            <rect width="300" height="300" fill="#F5EFE6"/>
+            <ellipse cx="150" cy="150" rx="95" ry="42" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity="0.5"/>
+            <ellipse cx="150" cy="150" rx="95" ry="42" fill="none" stroke="#D4AF37" stroke-width="0.5" opacity="0.2" transform="translate(0,5)"/>
+            <circle cx="150" cy="108" r="7" fill="#D4AF37" opacity="0.9"/>
+            <circle cx="196" cy="118" r="5" fill="#D4AF37" opacity="0.6"/>
+            <circle cx="104" cy="118" r="5" fill="#D4AF37" opacity="0.6"/>
+            <circle cx="222" cy="142" r="4" fill="#D4AF37" opacity="0.4"/>
+            <circle cx="78" cy="142" r="4" fill="#D4AF37" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Bracelets</p>
+          <h3 class="product-name">Celestial Tennis Bracelet</h3>
+          <div class="product-footer">
+            <span class="product-price">$2,450</span>
+            <button class="btn-add">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+            <rect width="300" height="300" fill="#F5EFE6"/>
+            <line x1="110" y1="70" x2="110" y2="100" stroke="#D4AF37" stroke-width="1.2" opacity="0.6"/>
+            <line x1="190" y1="70" x2="190" y2="100" stroke="#D4AF37" stroke-width="1.2" opacity="0.6"/>
+            <path d="M110,100 Q90,155 110,195 Q130,155 110,100Z" fill="#D4AF37" opacity="0.75"/>
+            <path d="M190,100 Q170,155 190,195 Q210,155 190,100Z" fill="#D4AF37" opacity="0.75"/>
+            <circle cx="110" cy="68" r="6" fill="#D4AF37" opacity="0.9"/>
+            <circle cx="190" cy="68" r="6" fill="#D4AF37" opacity="0.9"/>
+            <circle cx="110" cy="68" r="3" fill="#FFFFFF" opacity="0.6"/>
+            <circle cx="190" cy="68" r="3" fill="#FFFFFF" opacity="0.6"/>
+          </svg>
+          <div class="product-badge">New</div>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Earrings</p>
+          <h3 class="product-name">Aurora Drop Earrings</h3>
+          <div class="product-footer">
+            <span class="product-price">$640</span>
+            <button class="btn-add">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+            <rect width="300" height="300" fill="#F5EFE6"/>
+            <circle cx="150" cy="140" r="70" fill="none" stroke="#D4AF37" stroke-width="12" opacity="0.15"/>
+            <circle cx="150" cy="140" r="70" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity="0.6"/>
+            <circle cx="150" cy="140" r="58" fill="none" stroke="#D4AF37" stroke-width="0.5" opacity="0.3"/>
+            <circle cx="150" cy="70" r="5" fill="#D4AF37" opacity="0.9"/>
+            <circle cx="182" cy="79" r="4" fill="#D4AF37" opacity="0.7"/>
+            <circle cx="205" cy="105" r="4" fill="#D4AF37" opacity="0.7"/>
+            <circle cx="210" cy="140" r="5" fill="#D4AF37" opacity="0.9"/>
+            <circle cx="205" cy="175" r="4" fill="#D4AF37" opacity="0.7"/>
+            <circle cx="182" cy="201" r="4" fill="#D4AF37" opacity="0.7"/>
+            <circle cx="150" cy="210" r="5" fill="#D4AF37" opacity="0.9"/>
+            <circle cx="118" cy="201" r="4" fill="#D4AF37" opacity="0.7"/>
+            <circle cx="95" cy="175" r="4" fill="#D4AF37" opacity="0.7"/>
+            <circle cx="90" cy="140" r="5" fill="#D4AF37" opacity="0.9"/>
+            <circle cx="95" cy="105" r="4" fill="#D4AF37" opacity="0.7"/>
+            <circle cx="118" cy="79" r="4" fill="#D4AF37" opacity="0.7"/>
+          </svg>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Rings</p>
+          <h3 class="product-name">Pavé Eternity Band</h3>
+          <div class="product-footer">
+            <span class="product-price">$3,200</span>
+            <button class="btn-add">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+            <rect width="300" height="300" fill="#F5EFE6"/>
+            <path d="M50,80 Q150,160 250,80" fill="none" stroke="#D4AF37" stroke-width="1" opacity="0.4" stroke-dasharray="5 3"/>
+            <path d="M60,95 Q150,180 240,95" fill="none" stroke="#D4AF37" stroke-width="1" opacity="0.5" stroke-dasharray="5 3"/>
+            <path d="M70,115 Q150,205 230,115" fill="none" stroke="#D4AF37" stroke-width="1.2" opacity="0.6" stroke-dasharray="5 3"/>
+            <polygon points="150,205 158,222 150,230 142,222" fill="#D4AF37" opacity="0.85"/>
+            <circle cx="120" cy="185" r="5" fill="#D4AF37" opacity="0.7"/>
+            <circle cx="180" cy="185" r="5" fill="#D4AF37" opacity="0.7"/>
+          </svg>
+          <div class="product-badge sale">Sale</div>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Necklaces</p>
+          <h3 class="product-name">Trio Layer Necklace Set</h3>
+          <div class="product-footer">
+            <span class="product-price">$1,080 <s>$1,400</s></span>
+            <button class="btn-add">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="products-cta">
+      <a href="#" class="btn-outline-dark">View All Pieces</a>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─────────────────────────────────────────────── -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-visual">
+        <svg viewBox="0 0 480 560" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="aboutGlow" cx="50%" cy="45%" r="55%">
+              <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.14"/>
+              <stop offset="100%" stop-color="#111111" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="480" height="560" fill="#111111" rx="2"/>
+          <rect width="480" height="560" fill="url(#aboutGlow)"/>
+          <circle cx="240" cy="260" r="150" fill="none" stroke="#D4AF37" stroke-width="0.6" opacity="0.3"/>
+          <circle cx="240" cy="260" r="110" fill="none" stroke="#D4AF37" stroke-width="0.4" opacity="0.2"/>
+          <polygon points="240,130 254,196 320,196 266,236 286,302 240,262 194,302 214,236 160,196 226,196" fill="#D4AF37" opacity="0.12"/>
+          <polygon points="240,130 254,196 320,196 266,236 286,302 240,262 194,302 214,236 160,196 226,196" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity="0.55"/>
+          <circle cx="240" cy="260" r="20" fill="#D4AF37" opacity="0.2"/>
+          <circle cx="240" cy="260" r="7" fill="#D4AF37" opacity="0.7"/>
+          <path d="M30,30 L80,30 L80,35 M30,30 L30,80 L35,80" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity="0.4"/>
+          <path d="M450,30 L400,30 L400,35 M450,30 L450,80 L445,80" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity="0.4"/>
+          <path d="M30,530 L80,530 L80,525 M30,530 L30,480 L35,480" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity="0.4"/>
+          <path d="M450,530 L400,530 L400,525 M450,530 L450,480 L445,480" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity="0.4"/>
+          <text x="240" y="430" text-anchor="middle" fill="#D4AF37" font-family="Cormorant Garamond" font-style="italic" font-size="16" opacity="0.6">Since 2010</text>
+          <line x1="140" y1="445" x2="340" y2="445" stroke="#D4AF37" stroke-width="0.4" opacity="0.3"/>
+        </svg>
+      </div>
+
+      <div class="about-text">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="about-heading">
+          Where Craft Meets<br/><em>Quiet Luxury</em>
+        </h2>
+        <p>Anisa was founded in 2010 by master goldsmith Éloise Faure with a single belief: true luxury does not announce itself. It endures.</p>
+        <p>Every piece is hand-finished in our Paris atelier using 18K gold, ethically sourced diamonds, and gemstones selected one at a time. We work with four generations of family suppliers — relationships built on trust, transparency, and shared reverence for the craft.</p>
+        <p>Our collections are not seasonal. They are permanent. Designed to be worn for decades, passed between people who love each other, and discovered again in the bottom of an old jewelry box.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">15+</span>
+            <span class="stat-label">Years of craft</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">4,200</span>
+            <span class="stat-label">Pieces made</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Ethically sourced</span>
+          </div>
+        </div>
+        <a href="#contact" class="btn-primary">Work With Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ───────────────────────────────────────────── -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-left">
+        <p class="section-eyebrow">Get in Touch</p>
+        <h2 class="contact-heading">Start a Conversation</h2>
+        <p class="contact-intro">Looking for a bespoke commission, a gift consultation, or simply want to know more about a piece? We'd love to hear from you.</p>
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <span class="detail-label">Atelier</span>
+            <span>14 Rue de la Paix, Paris 75002</span>
+          </div>
+          <div class="contact-detail-item">
+            <span class="detail-label">Email</span>
+            <span>hello@Anisa jewelry.com</span>
+          </div>
+          <div class="contact-detail-item">
+            <span class="detail-label">Hours</span>
+            <span>Mon–Sat, 10am–7pm</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" onsubmit="return false;">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject">
+            <option value="">Select a topic</option>
+            <option>Bespoke Commission</option>
+            <option>Gift Consultation</option>
+            <option>Product Enquiry</option>
+            <option>Repair & Care</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us what you have in mind…"></textarea>
+        </div>
+        <button type="submit" class="btn-primary full-width">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">
+          <span class="logo-mark">✦</span>
+          <span class="logo-text">Aurum</span>
+        </a>
+        <p>Handcrafted luxury jewelry.<br/>Made to last a lifetime.</p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <a href="#products">Rings</a>
+          <a href="#products">Necklaces</a>
+          <a href="#products">Bracelets</a>
+          <a href="#products">Earrings</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#about">Our Story</a>
+          <a href="#contact">Contact</a>
+          <a href="#">Sustainability</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <a href="#">Shipping</a>
+          <a href="#">Returns</a>
+          <a href="#">Ring Sizing</a>
+          <a href="#">Care Guide</a>
+        </div>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Pinterest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.03-2.84.19-.78 1.26-5.34 1.26-5.34s-.32-.64-.32-1.59c0-1.49.87-2.6 1.94-2.6.92 0 1.36.69 1.36 1.52 0 .92-.59 2.31-.89 3.59-.25 1.07.53 1.94 1.58 1.94 1.9 0 3.36-2 3.36-4.89 0-2.56-1.84-4.34-4.46-4.34-3.04 0-4.82 2.28-4.82 4.64 0 .92.35 1.9.79 2.43.09.11.1.2.07.31-.08.33-.26 1.07-.3 1.22-.05.19-.16.24-.37.14-1.39-.65-2.26-2.68-2.26-4.31 0-3.51 2.55-6.73 7.35-6.73 3.86 0 6.86 2.75 6.86 6.42 0 3.83-2.41 6.91-5.75 6.91-1.12 0-2.18-.58-2.54-1.27l-.69 2.58c-.25.97-.93 2.18-1.39 2.92.36.11.73.17 1.12.17 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Aurum Jewelry. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
